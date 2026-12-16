@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messenger</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            background-color: white;
+        }
+
+        .sidebar {
+            width: 65px;
+            height: 100vh;
+            background-color: #34445f;
+            position: fixed;
+            left: 0;
+            top: 0;
+        }
+
+        .sidebar i {
+            color: white;
+            font-size: 22px;
+            display: block;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .content {
+            margin-left: 85px;
+            padding: 20px;
+        }
+
+        .profile {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .contact {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .contact:hover {
+            background-color: #e5e5e5;
+        }
+
+        .active {
+            background-color: #dddddd;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <i class="bi bi-person-circle"></i>
+        <i class="bi bi-chat-dots-fill"></i>
+        <i class="bi bi-people-fill"></i>
+        <i class="bi bi-gear-fill"></i>
+        <i class="bi bi-megaphone-fill"></i>
+    </div>
+    <div class="content">
+        <div class="d-flex gap-3 mb-3">
+            <span>All</span>
+            <span>Friends</span>
+            <span>Groups</span>
+            <span>Official Accounts</span>
+        </div>
+        <input type="text" class="form-control mb-3"
+            placeholder="Search">
+        <div class="contact">
+            <img class="profile"
+            src="https://i.pinimg.com/736x/ed/54/66/ed54661f834c14b1175f51408de7f073.jpg">
+            <span>Ped</span>
+        </div>
+        <div class="contact">
+            <img class="profile"
+            src="https://i.pinimg.com/736x/8a/ff/a8/8affa8700bcf21b4b03eee4249afc460.jpg">
+            <span>Peem</span>
+        </div>
+        <div class="contact active">
+            <img class="profile"
+            src="https://i.pinimg.com/736x/28/2a/37/282a3754aa489c83f791917c016926bc.jpg">
+            <span>Mos</span>
+        </div>
+        <div class="contact">
+            <img class="profile"
+            src="https://i.pinimg.com/736x/59/54/f1/5954f1297cb19ccd521a4f97949390de.jpg">
+            <span>Nongpun</span>
+        </div>
+        <div class="contact">
+            <img class="profile"
+            src="https://i.pinimg.com/736x/d1/4e/73/d14e7394fec711e936295914648df624.jpg">
+            <span>Khaw</span>
+        </div>
+        <div class="contact">
+            <img class="profile"
+            src="https://i.pinimg.com/736x/33/93/dd/3393dde014a526215154babcdc50ee70.jpg">
+            <span>Pim</span>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
